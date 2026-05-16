@@ -1,4 +1,1 @@
-# READ-ME
-AHMED HOSSAM ELDEN ABDO غيرت الاكونت
-sec 1
-NUM 11
+غيرت الاكونت
